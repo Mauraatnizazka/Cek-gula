@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Bayangan tetesan -->
+    <path
+        android:fillColor="#26000000"
+        android:pathData="M54,28C54,28 32,50 32,62a22,22 0 0 0 44,0C76,50 54,28 54,28z" />
+
+    <!-- Tetesan putih -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,24C54,24 32,46 32,58a22,22 0 0 0 44,0C76,46 54,24 54,24z" />
+
+    <!-- Kilau tetesan -->
+    <path
+        android:fillColor="#D9F3EE"
+        android:pathData="M41,56a3,3 0 0 1 6,0c0,4 2,7 5,9c-5,1 -11,-3 -11,-9z" />
+
+    <!-- Garis detak / pulse -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M39,59h8l3,-8l5,17l4,-9h8"
+        android:strokeWidth="3.4"
+        android:strokeColor="#0F7B6C"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>
